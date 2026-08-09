@@ -1,0 +1,25 @@
+{
+  "mode": "DEMO DATA \u2014 NO NETWORK ACTIVITY",
+  "findings": [
+    {
+      "id": "ARC-DEMO-001",
+      "severity": "Medium",
+      "status": "Verified",
+      "title": "Administrative interface exposed to the public Internet",
+      "target": "portal.example.com",
+      "evidence": "evidence/http/admin-interface.txt",
+      "impact": "Increases attack surface and exposes an authentication surface to untrusted networks.",
+      "remediation": "Restrict management access and enforce MFA."
+    },
+    {
+      "id": "ARC-DEMO-002",
+      "severity": "Low",
+      "status": "Verified",
+      "title": "HTTP response discloses unnecessary server metadata",
+      "target": "example.com",
+      "evidence": "evidence/http/headers.txt",
+      "impact": "Provides additional fingerprinting information.",
+      "remediation": "Reduce unnecessary server-identifying response metadata."
+    }
+  ]
+}

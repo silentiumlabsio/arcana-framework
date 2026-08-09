@@ -1,0 +1,30 @@
+{
+  "mode": "DEMO DATA \u2014 NO NETWORK ACTIVITY",
+  "events": [
+    {
+      "time": "20:14:02",
+      "event": "Authorized target set approved",
+      "actor": "analyst"
+    },
+    {
+      "time": "20:14:07",
+      "event": "Mission queued",
+      "actor": "arcana-x"
+    },
+    {
+      "time": "20:14:11",
+      "event": "Restricted stage advanced in fixture simulation",
+      "actor": "arcana-x"
+    },
+    {
+      "time": "20:14:18",
+      "event": "Evidence bundle sealed",
+      "actor": "worker-demo"
+    },
+    {
+      "time": "20:16:42",
+      "event": "Finding marked Verified",
+      "actor": "analyst"
+    }
+  ]
+}

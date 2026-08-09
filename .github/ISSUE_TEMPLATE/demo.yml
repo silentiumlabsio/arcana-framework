@@ -1,0 +1,41 @@
+name: Arcana X demo issue
+description: Report a visual, accessibility, or fixture-only demo problem.
+title: "demo: "
+labels:
+  - demo
+body:
+  - type: markdown
+    attributes:
+      value: The public demo is static and non-networked. Proposals that add target execution, scanners, sockets, shells, or arbitrary URL requests are out of scope.
+  - type: dropdown
+    id: view
+    attributes:
+      label: Affected view
+      options:
+        - Overview
+        - Scope
+        - Missions
+        - Recon
+        - Services
+        - Findings
+        - Evidence
+        - Reports
+        - Activity
+        - Settings
+        - Multiple views
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+      description: Describe the visual, accessibility, or fixture-only behavior.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: Any included screenshot uses fictional reserved targets and contains no private workstation or assessment data.
+          required: true

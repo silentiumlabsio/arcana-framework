@@ -1,0 +1,9 @@
+FICTIONAL DEMO DATA — NOT COLLECTED FROM A NETWORK
+Target: https://portal.example.com/login
+Observed: 2026-08-08T20:14:21Z
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Cache-Control: no-store
+Server: Example Gateway
+X-Arcana-Fixture: true

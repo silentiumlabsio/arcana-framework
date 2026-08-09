@@ -1,0 +1,47 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+*credentials*
+*secret*
+*apikey*
+
+# Assessment evidence
+evidence/
+loot/
+assessments/
+reports/private/
+targets/
+screenshots/private/
+*.pcap
+*.pcapng
+*.har
+*.sqlite
+*.db
+*.tar
+*.tar.gz
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+coverage/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

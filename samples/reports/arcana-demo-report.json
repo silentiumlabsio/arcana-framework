@@ -1,0 +1,29 @@
+{
+  "classification": "FICTIONAL DEMO REPORT — NO NETWORK ACTIVITY",
+  "project": "Northstar External Baseline (fictional)",
+  "authorization_reference": "LAB-DEMO-2026-001",
+  "profile": "Full Authorized External Baseline",
+  "targets": ["example.com", "portal.example.com", "203.0.113.0/24"],
+  "status": "analyst_reviewed",
+  "findings": [
+    {
+      "id": "ARC-DEMO-001",
+      "severity": "medium",
+      "status": "verified",
+      "title": "Administrative interface exposed to the public internet",
+      "target": "portal.example.com",
+      "evidence": ["../fictional-evidence/http-response-headers.txt"],
+      "remediation_status": "open"
+    },
+    {
+      "id": "ARC-DEMO-002",
+      "severity": "low",
+      "status": "verified",
+      "title": "HTTP response discloses unnecessary server metadata",
+      "target": "example.com",
+      "evidence": ["../fictional-evidence/http-response-headers.txt"],
+      "remediation_status": "planned"
+    }
+  ],
+  "limitations": "Static fictional fixtures only; no target interaction occurred."
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "DEMO DATA \u2014 NO NETWORK ACTIVITY",
+  "project": "Arcana Framework Demo",
+  "authorization_reference": "LAB-DEMO-2026-001",
+  "targets": [
+    {
+      "target": "example.com",
+      "type": "domain",
+      "status": "approved"
+    },
+    {
+      "target": "203.0.113.10",
+      "type": "ip",
+      "status": "approved"
+    },
+    {
+      "target": "https://portal.example.com/login",
+      "type": "url",
+      "status": "approved"
+    }
+  ],
+  "profile": "Full Authorized External Baseline"
+}

@@ -1,0 +1,19 @@
+{
+  "mode": "DEMO DATA \u2014 NO NETWORK ACTIVITY",
+  "artifacts": [
+    {
+      "job_id": "job-demo-20260808-001",
+      "target": "example.com",
+      "artifact": "dns-record.json",
+      "integrity": "verified",
+      "sha256": "59d3b085c967f8382bc23511d96d1256d4665f05f6df4afffc0da8134d851f26"
+    },
+    {
+      "job_id": "job-demo-20260808-001",
+      "target": "example.com",
+      "artifact": "http-response-headers.txt",
+      "integrity": "verified",
+      "sha256": "1a16680952691cbdcc1673836fd2a545d669ce145ef766cedeb05361c4cfb79b"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "classification": "FICTIONAL DEMO DATA",
+  "target": "portal.example.com",
+  "record_type": "A",
+  "answers": ["203.0.113.20"],
+  "ttl": 300,
+  "observed_at": "2026-08-08T20:14:18Z",
+  "source": "static fixture"
+}
