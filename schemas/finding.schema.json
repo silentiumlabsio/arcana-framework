@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/arcana/schemas/finding.schema.json",
+  "title": "Arcana Public Finding",
+  "description": "An analyst-authored fictional finding with evidence and remediation traceability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "classification",
+    "finding_id",
+    "assessment_id",
+    "title",
+    "target_reference",
+    "state",
+    "severity",
+    "confidence",
+    "observation",
+    "impact",
+    "evidence_references",
+    "remediation"
+  ],
+  "properties": {
+    "classification": {
+      "const": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY"
+    },
+    "finding_id": { "type": "string", "pattern": "^ARC-DEMO-[0-9]{3}$" },
+    "assessment_id": { "type": "string", "pattern": "^assessment-demo-[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+    "target_reference": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "state": {
+      "enum": ["needs_review", "validating", "verified", "remediation", "retest", "closed"]
+    },
+    "severity": {
+      "enum": ["critical", "high", "medium", "low", "informational"]
+    },
+    "confidence": {
+      "enum": ["low", "moderate", "high"]
+    },
+    "observation": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "impact": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "limitations": { "type": "string", "maxLength": 1000 },
+    "evidence_references": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^artifact-demo-[a-z0-9-]+$" }
+    },
+    "remediation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recommendation", "status"],
+      "properties": {
+        "recommendation": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "status": { "enum": ["open", "planned", "in_progress", "ready_for_retest", "resolved", "accepted"] },
+        "target_date": { "type": "string", "format": "date" },
+        "owner_role": { "type": "string", "maxLength": 100 }
+      }
+    },
+    "retest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["not_requested", "scheduled", "passed", "failed", "inconclusive"] },
+        "performed_at": { "type": "string", "format": "date-time" },
+        "evidence_references": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^artifact-demo-[a-z0-9-]+$" }
+        },
+        "note": { "type": "string", "maxLength": 1000 }
+      }
+    }
+  }
+}

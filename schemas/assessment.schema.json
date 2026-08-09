@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/arcana/schemas/assessment.schema.json",
+  "title": "Arcana Public Assessment Record",
+  "description": "Public-safe assessment context for fictional demonstrations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "classification",
+    "assessment_id",
+    "title",
+    "authorization_reference",
+    "authorized_window",
+    "scope",
+    "profile",
+    "status"
+  ],
+  "properties": {
+    "classification": {
+      "const": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY"
+    },
+    "assessment_id": {
+      "type": "string",
+      "pattern": "^assessment-demo-[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "authorization_reference": {
+      "type": "string",
+      "pattern": "^LAB-DEMO-[0-9]{4}-[0-9]{3}$"
+    },
+    "authorized_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["starts_at", "ends_at", "timezone"],
+      "properties": {
+        "starts_at": { "type": "string", "format": "date-time" },
+        "ends_at": { "type": "string", "format": "date-time" },
+        "timezone": { "const": "UTC" }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["included", "excluded"],
+      "properties": {
+        "included": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/scopeEntry" }
+        },
+        "excluded": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/scopeEntry" }
+        }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "interaction_level"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^profile-demo-[a-z0-9-]+$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "interaction_level": {
+          "enum": ["passive", "minimal", "controlled"]
+        }
+      }
+    },
+    "status": {
+      "enum": ["draft", "authorized", "active", "paused", "review", "complete", "cancelled"]
+    },
+    "stop_conditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 200 }
+    }
+  },
+  "$defs": {
+    "scopeEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "value"],
+      "properties": {
+        "type": { "enum": ["domain", "hostname", "ip", "cidr", "url"] },
+        "value": { "type": "string", "minLength": 1, "maxLength": 255 },
+        "note": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}
