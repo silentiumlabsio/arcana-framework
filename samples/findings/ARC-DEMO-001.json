@@ -1,0 +1,29 @@
+{
+  "classification": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY",
+  "finding_id": "ARC-DEMO-001",
+  "assessment_id": "assessment-demo-northstar",
+  "title": "Administrative interface exposed to the public internet",
+  "target_reference": "portal.example.com",
+  "state": "remediation",
+  "severity": "medium",
+  "confidence": "high",
+  "observation": "A fictional administrative sign-in surface is represented as reachable from the public internet in the static demo fixtures.",
+  "impact": "An unnecessary public management surface can increase attack surface and expose authentication workflows to untrusted networks.",
+  "limitations": "This record is a static fictional example. No network connection, target interaction, or real validation occurred.",
+  "evidence_references": [
+    "artifact-demo-http-headers",
+    "artifact-demo-service-inventory"
+  ],
+  "remediation": {
+    "recommendation": "Restrict the fictional management surface to approved administrative networks, require strong authentication, and monitor access attempts.",
+    "status": "ready_for_retest",
+    "target_date": "2026-08-22",
+    "owner_role": "Example Platform Operations"
+  },
+  "retest": {
+    "status": "scheduled",
+    "performed_at": "2026-08-23T16:00:00Z",
+    "evidence_references": [],
+    "note": "Fictional retest window reserved; no activity is performed by this repository."
+  }
+}

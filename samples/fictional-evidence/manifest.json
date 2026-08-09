@@ -1,17 +1,53 @@
 {
   "classification": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY",
-  "job_id": "job-demo-20260808-001",
+  "bundle_id": "bundle-demo-northstar-001",
+  "assessment_id": "assessment-demo-northstar",
   "authorization_reference": "LAB-DEMO-2026-001",
-  "target": "portal.example.com",
   "created_at": "2026-08-08T20:14:22Z",
   "artifacts": [
     {
+      "artifact_id": "artifact-demo-dns-record",
       "path": "dns-record.json",
-      "sha256": "59d3b085c967f8382bc23511d96d1256d4665f05f6df4afffc0da8134d851f26"
+      "media_type": "application/json",
+      "target_reference": "portal.example.com",
+      "collected_at": "2026-08-08T20:14:18Z",
+      "sha256": "59d3b085c967f8382bc23511d96d1256d4665f05f6df4afffc0da8134d851f26",
+      "integrity_status": "verified",
+      "handling": "public-fictional",
+      "finding_references": []
     },
     {
+      "artifact_id": "artifact-demo-http-headers",
       "path": "http-response-headers.txt",
-      "sha256": "1a16680952691cbdcc1673836fd2a545d669ce145ef766cedeb05361c4cfb79b"
+      "media_type": "text/plain",
+      "target_reference": "portal.example.com",
+      "collected_at": "2026-08-08T20:14:21Z",
+      "sha256": "1a16680952691cbdcc1673836fd2a545d669ce145ef766cedeb05361c4cfb79b",
+      "integrity_status": "verified",
+      "handling": "public-fictional",
+      "finding_references": ["ARC-DEMO-001", "ARC-DEMO-002"]
+    },
+    {
+      "artifact_id": "artifact-demo-service-inventory",
+      "path": "service-inventory.json",
+      "media_type": "application/json",
+      "target_reference": "203.0.113.10",
+      "collected_at": "2026-08-08T20:14:20Z",
+      "sha256": "e60718b2c67bcbcc729d98b2e9c86d80a3947dc9c57d09607fdebbc8269e551c",
+      "integrity_status": "verified",
+      "handling": "public-fictional",
+      "finding_references": ["ARC-DEMO-001"]
+    },
+    {
+      "artifact_id": "artifact-demo-tls-metadata",
+      "path": "tls-metadata.json",
+      "media_type": "application/json",
+      "target_reference": "portal.example.com",
+      "collected_at": "2026-08-08T20:14:19Z",
+      "sha256": "a1c7b80f0eb6d1758c3f9ffc29f628e3e3c4dfe7a413fe0566a9deafedcd728b",
+      "integrity_status": "verified",
+      "handling": "public-fictional",
+      "finding_references": []
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "classification": "FICTIONAL DEMO REPORT — NO NETWORK ACTIVITY",
+  "assessment_id": "assessment-demo-northstar",
+  "finding_id": "ARC-DEMO-001",
+  "retest_id": "retest-demo-001",
+  "status": "scheduled",
+  "scheduled_at": "2026-08-23T16:00:00Z",
+  "scope_reference": "portal.example.com",
+  "expected_control": "The fictional administrative surface is restricted to approved administrative networks.",
+  "evidence_references": [],
+  "limitations": "Static fictional record only; this repository cannot perform a retest."
+}

@@ -1,0 +1,3 @@
+finding_id,title,severity,owner_role,status,target_date,retest_status
+ARC-DEMO-001,Administrative interface exposed to the public internet,medium,Example Platform Operations,ready_for_retest,2026-08-22,scheduled
+ARC-DEMO-002,HTTP response discloses unnecessary server metadata,low,Example Web Operations,planned,2026-08-29,not_requested
