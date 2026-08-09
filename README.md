@@ -91,6 +91,17 @@ flowchart TB
 
 Read the full [public architecture](/docs/ARCHITECTURE.md), [feature map](/docs/FEATURES.md), and [publication boundary](/docs/PUBLICATION_BOUNDARY.md).
 
+## Documentation
+
+| Area | Public documentation |
+|---|---|
+| Authorization and scope | [Authorization records](/docs/AUTHORIZATION_RECORDS.md) · [Scope controls](/docs/SCOPE_CONTROLS.md) · [Assessment profiles](/docs/ASSESSMENT_PROFILES.md) |
+| Lifecycle | [Assessment lifecycle](/docs/ASSESSMENT_LIFECYCLE.md) · [Finding lifecycle](/docs/FINDING_LIFECYCLE.md) · [Remediation and retest](/docs/REMEDIATION_AND_RETEST.md) |
+| Evidence and reporting | [Evidence model](/docs/EVIDENCE_MODEL.md) · [Evidence flow](/architecture/EVIDENCE_FLOW.md) · [Reporting model](/docs/REPORTING_MODEL.md) |
+| Security boundaries | [Security model](/docs/SECURITY_MODEL.md) · [Trust boundaries](/architecture/TRUST_BOUNDARIES.md) · [Demo threat model](/docs/PUBLIC_DEMO_THREAT_MODEL.md) |
+| Public examples | [JSON Schemas](/schemas/README.md) · [Fictional evidence](/samples/fictional-evidence/README.md) · [Sample reports](/samples/reports/README.md) |
+| Reference | [Documentation index](/docs/README.md) · [Glossary](/docs/GLOSSARY.md) · [FAQ](/docs/FAQ.md) |
+
 ## Research history
 
 Arcana became one of the foundational engineering projects behind **Silentium Labs** and helped shape its approach to vulnerability research, independent validation, evidence integrity, responsible disclosure, and security automation.
@@ -121,13 +132,16 @@ The complete rules live in [docs/PUBLICATION_BOUNDARY.md](/docs/PUBLICATION_BOUN
 
 ```text
 arcana-framework/
+├── .github/            Public-safe issue and pull-request templates
 ├── architecture/        Public component and trust-boundary notes
 ├── branding/            Arcana visual language
 ├── case-studies/        Sanitized, non-reproduction research summaries
 ├── demo/                React + TypeScript fixture-only Arcana X demo
 ├── docs/                Product, safety, research, and publication docs
 ├── media/               Sanitized screenshots and repository visuals
+├── research/            Public research and disclosure principles
 ├── samples/             Fictional evidence and structured sample reports
+├── schemas/             Public-safe educational JSON data contracts
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── LICENSE_NOTICE.md

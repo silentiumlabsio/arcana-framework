@@ -1,0 +1,32 @@
+{
+  "classification": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY",
+  "assessment_id": "assessment-demo-northstar",
+  "title": "Northstar External Baseline (fictional)",
+  "authorization_reference": "LAB-DEMO-2026-001",
+  "authorized_window": {
+    "starts_at": "2026-08-08T20:00:00Z",
+    "ends_at": "2026-08-08T22:00:00Z",
+    "timezone": "UTC"
+  },
+  "scope": {
+    "included": [
+      { "type": "domain", "value": "example.com", "note": "Reserved example domain" },
+      { "type": "hostname", "value": "portal.example.com", "note": "Fictional administrative surface" },
+      { "type": "cidr", "value": "203.0.113.0/24", "note": "Documentation address range" }
+    ],
+    "excluded": [
+      { "type": "url", "value": "https://billing.example.com", "note": "Explicit fictional exclusion" }
+    ]
+  },
+  "profile": {
+    "id": "profile-demo-external-baseline",
+    "label": "Controlled external baseline",
+    "interaction_level": "minimal"
+  },
+  "status": "complete",
+  "stop_conditions": [
+    "Stop on any unexpected non-example target",
+    "Stop before accessing sensitive content",
+    "Stop if authorization or scope is ambiguous"
+  ]
+}

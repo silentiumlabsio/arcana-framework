@@ -1,0 +1,49 @@
+name: Public demo bug
+description: Report a reproducible problem in the fixture-only Arcana X demo.
+title: "[Demo bug]: "
+labels:
+  - demo
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Arcana X is a static fictional demo. Do not include real targets, assessment evidence, credentials, private infrastructure, unpublished vulnerabilities, or disclosure correspondence. Security reports do not belong in public issues; use the private contact described in `SECURITY.md`.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed all real target, client, security, and private environment data from this report.
+          required: true
+        - label: Any example values use reserved example domains or documentation address ranges.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Explain the visible fixture-only demo behavior.
+      placeholder: The Findings view does not preserve the selected fictional record after filtering.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction using fictional data
+      description: Use only the checked-in demo fixtures and UI controls.
+      placeholder: |
+        1. Open the local Arcana X demo.
+        2. Select the fictional finding ARC-DEMO-001.
+        3. Apply the Verified filter.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Repository revision
+      description: A public commit SHA or release tag; do not include a local filesystem path.

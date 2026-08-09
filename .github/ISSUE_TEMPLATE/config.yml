@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security issue
+  - name: Private security contact
     url: https://silentiumlabs.io
-    about: Do not disclose suspected vulnerabilities or sensitive evidence in a public issue.
+    about: Establish a private contact path before sharing sensitive security information.
+  - name: Responsible use policy
+    url: https://github.com/silentiumlabsio/arcana-framework/blob/main/RESPONSIBLE_USE.md
+    about: Review authorization, scope, and public demo restrictions before participating.

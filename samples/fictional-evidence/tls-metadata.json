@@ -1,0 +1,15 @@
+{
+  "classification": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY",
+  "target": "portal.example.com",
+  "observed_at": "2026-08-08T20:14:19Z",
+  "source": "static fixture",
+  "protocol": "TLSv1.3",
+  "certificate": {
+    "subject": "CN=portal.example.com",
+    "issuer": "CN=Example Certificate Authority",
+    "not_before": "2026-07-01T00:00:00Z",
+    "not_after": "2026-10-01T00:00:00Z",
+    "dns_names": ["portal.example.com"]
+  },
+  "assessment": "Fictional metadata represented for interface demonstration only"
+}

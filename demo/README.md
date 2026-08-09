@@ -30,6 +30,8 @@ pnpm run dev
 pnpm run check
 ```
 
+The check suite rejects common network and execution primitives, validates fixture labels and reserved targets, verifies the static browser policy, checks dependency boundaries, type-checks the application, and produces a release build.
+
 `check` runs a static network-boundary review and the production TypeScript/Vite build. The static check blocks common browser networking APIs, networking/scanner packages, remote URLs, and child-process/socket imports in demo source.
 
 The generated `dist/` directory is ignored and is not required in the public repository.

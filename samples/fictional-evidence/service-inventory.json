@@ -1,0 +1,10 @@
+{
+  "classification": "FICTIONAL DEMO DATA — NO NETWORK ACTIVITY",
+  "target": "203.0.113.10",
+  "observed_at": "2026-08-08T20:14:20Z",
+  "source": "static fixture",
+  "services": [
+    { "transport": "tcp", "port": 443, "service": "https", "state": "represented-open", "product": "Example Gateway" },
+    { "transport": "tcp", "port": 8443, "service": "https-alt", "state": "represented-open", "product": "Example Administration" }
+  ]
+}
