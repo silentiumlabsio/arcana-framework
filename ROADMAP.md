@@ -10,12 +10,15 @@ This roadmap covers the public showcase and public-safe workflow material. It is
 - [x] Sanitized research-history and case-study summaries
 - [x] Deterministic Arcana X screenshots
 - [x] Publication, security, and responsible-use policies
+- [x] Public assessment, finding, evidence-manifest, and report schemas
+- [x] Fixture validation, static policy checks, and dependency boundary checks
+- [x] Fictional remediation register and retest record
 
 ## Next
 
 - [ ] Expand accessibility and keyboard-navigation testing
-- [ ] Add fixture schema validation and component tests
-- [ ] Add more fictional remediation and retest scenarios
+- [ ] Add component-level accessibility and interaction tests
+- [ ] Add more fictional remediation and retest state transitions
 - [ ] Publish a documentation site after the repository boundary is approved
 - [ ] Add print-focused report layouts using fictional data
 

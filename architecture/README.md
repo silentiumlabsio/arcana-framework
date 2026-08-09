@@ -2,6 +2,12 @@
 
 This directory contains public-safe architecture views for Arcana Framework. The canonical system overview is [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md).
 
+## Architecture views
+
+- [Evidence flow](EVIDENCE_FLOW.md) — authorization through reporting and retest.
+- [Trust boundaries](TRUST_BOUNDARIES.md) — conceptual public/private contracts.
+- [Arcana X safety architecture](DEMO_SAFETY.md) — why the fixture-only demo has no execution path.
+
 ## Trust boundaries
 
 | Boundary | Public contract | Deliberately excluded |
